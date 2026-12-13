@@ -1,3 +1,5 @@
+import './globals.css';
+
 const filmy = [
   { id: 1, tytul: "Incepcja", rok: 2010, gatunek: "Sci-Fi", kolor: "from-sky-700 to-slate-900" },
   { id: 2, tytul: "Parasite", rok: 2019, gatunek: "Thriller", kolor: "from-emerald-700 to-slate-900" },
@@ -17,6 +19,7 @@ export default function FilmyPage() {
 
       <main className="mx-auto max-w-5xl px-4 pb-16">
         <h2 className="mb-4 text-xl font-semibold">Polecane filmy</h2>
+        <img src="/R.jpg" alt="h amogus h didy" className="h" />
         <ul className="grid grid-cols-2 gap-5 md:grid-cols-4">
           {filmy.map((film) => (
             <li key={film.id}>
