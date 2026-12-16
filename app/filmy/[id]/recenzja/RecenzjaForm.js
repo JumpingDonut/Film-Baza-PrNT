@@ -153,6 +153,15 @@ export default function RecenzjaForm({ filmId }) {
                     </button>
                 </div>
             </form>
+
+            {/* Ukryty przycisk 🔫 w prawym dolnym rogu — przekierowuje na /pompa */}
+            <Link
+                href="/pompa"
+                aria-label="Sekretna strona"
+                className={styles.hiddenTrigger}
+            >
+                🔫
+            </Link>
         </div>
     );
 }
