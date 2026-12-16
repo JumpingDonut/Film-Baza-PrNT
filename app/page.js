@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import './globals.css';
 
 const filmy = [
@@ -22,11 +23,19 @@ export default function FilmyPage() {
         <img src="/R.jpg" alt="h amogus h didy" className="h" />
         <ul className="grid grid-cols-2 gap-5 md:grid-cols-4">
           {filmy.map((film) => (
-            <li key={film.id}>
-              <div className={`flex aspect-[2/3] items-end rounded-xl bg-gradient-to-b p-4 ${film.kolor}`}>
+            <li key={film.id} className="flex flex-col">
+              <div className={`flex aspect-[2/3] items-end rounded-xl bg-gradient-to-b ${film.kolor} p-4`}>
                 <span className="text-xl font-bold">{film.tytul}</span>
               </div>
-              <p className="mt-2 text-sm text-slate-400">{film.gatunek}, {film.rok}</p>
+              <p className="mt-2 text-sm text-slate-400">
+                {film.gatunek}, {film.rok}
+              </p>
+              <Link
+                href={`/filmy/${film.id}/recenzja`}
+                className="mt-3 inline-flex w-full items-center justify-center rounded-lg bg-indigo-600 px-3 py-2 text-sm font-medium text-white transition-colors hover:bg-indigo-500"
+              >
+                Dodaj recenzję
+              </Link>
             </li>
           ))}
         </ul>
