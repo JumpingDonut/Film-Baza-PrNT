@@ -32,6 +32,6 @@ body {
 }
 
 .h:hover {
-  transition: 1s ease;
-  transform: scale(2) rotate(1000deg) skew(10);
+  transition: all 1s ease;
+  transform: scale(3) rotate(10000deg) skew(1000deg);
 }
