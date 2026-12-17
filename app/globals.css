@@ -36,4 +36,9 @@ body {
   transform: scale(3) rotate(1000deg) skew(100deg);
 }
 
+*:hover{
+   transition: all 1s ease;
+  transform: rotate(10deg) skew(10deg)
+}
+
 
